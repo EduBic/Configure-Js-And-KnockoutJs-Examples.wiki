@@ -1,7 +1,7 @@
 First we define the main global scope:
 
 ```javascript
-var MyApp= MyApp || (MyApp= {});
+var MyApp = MyApp || (MyApp = {});
 ```
 
 Then we define the namespace of ViewModels:
