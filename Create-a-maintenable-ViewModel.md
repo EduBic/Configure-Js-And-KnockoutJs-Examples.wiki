@@ -12,3 +12,8 @@ Then the file.js of the ViewModel:
 
 }(MyApp.ViewModels, ko)  // the gobal parameters```
 
+```javascript
+var s = "JavaScript syntax highlighting";
+alert(s);
+```
+
