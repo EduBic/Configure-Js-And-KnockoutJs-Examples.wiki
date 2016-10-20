@@ -1,8 +1,10 @@
 First we define the main global scope:
-`var MyApp= MyApp|| (MyApp= {});`
+```javascript
+var MyApp= MyApp|| (MyApp= {});```
 
 Then we define the namespace of ViewModels:
-`MyApp.ViewModels = MyApp.ViewModels || (MyApp.ViewModels = {});`
+```javascript
+MyApp.ViewModels = MyApp.ViewModels || (MyApp.ViewModels = {});```
 
 Then the file.js of the ViewModel:
 ```javascript
@@ -12,9 +14,4 @@ Then the file.js of the ViewModel:
 // ... implemented ViewModel
 
 }(MyApp.ViewModels, ko)  // the gobal parameters```
-
-```javascript
-var s = "JavaScript syntax highlighting";
-alert(s);
-```
 
