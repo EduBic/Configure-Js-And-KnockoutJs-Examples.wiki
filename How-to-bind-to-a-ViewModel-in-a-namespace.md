@@ -25,7 +25,7 @@ Now we build a ViewModel in MyApp.ViewModels scope:
         };
     };
     
-    // ViewModel methods
+    // alternative way for define function
     
     MyApp.ViewModels.myVM.externalFunction = function () {
         console.log("anotherFunction called");
