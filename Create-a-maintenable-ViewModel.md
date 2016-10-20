@@ -15,8 +15,11 @@ Then the file.js of the ViewModel:
 ```javascript
 (function (ViewModels, ko) {   // global variables in input
   'use strict'
+  
+  ViewModels.MyViewModel = function () {   // ViewModels stay for MyApp.ViewModels
+    // ... implemented ViewModel
+  };
 
-// ... implemented ViewModel
-
-}(MyApp.ViewModels, ko)  // gobal parameters```
+}(MyApp.ViewModels, ko)  // gobal parameters
+```
 
