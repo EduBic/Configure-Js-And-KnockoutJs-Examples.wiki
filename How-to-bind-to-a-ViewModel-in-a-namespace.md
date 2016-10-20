@@ -1,4 +1,4 @@
-First of all, the file script.js.
+First of all, the file **script.js**.
 We have this namespaces:
 
 ```javascript
@@ -7,7 +7,7 @@ var MyApp = MyApp || (MyApp = {});
 MyApp.ViewModels = MyApp.ViewModels || (MyApp.ViewModels = {});
 ```
 
-Now we build a ViewModel in MyApp.ViewModels scope:
+Now we build a ViewModel in **MyApp.ViewModels** scope:
 
 ```javascript
 (function(ViewModels, ko) {
