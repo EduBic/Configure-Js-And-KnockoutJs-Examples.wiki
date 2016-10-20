@@ -5,10 +5,10 @@ Then we define the namespace of ViewModels:
 `MyApp.ViewModels = MyApp.ViewModels || (MyApp.ViewModels = {});`
 
 Then the file.js of the ViewModel:
-``(function (ViewModels, ko) {   // the global variable in input`
-  `'use strict'`
+```javascript(function (ViewModels, ko) {   // the global variable in input
+  'use strict'
 
-`// ... implemented ViewModel`
+// ... implemented ViewModel
 
-`}(MyApp.ViewModels, ko)  // the gobal parameters``
+}(MyApp.ViewModels, ko)  // the gobal parameters```
 
